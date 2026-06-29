@@ -1,16 +1,64 @@
-# React + Vite
+# 🏏 RCB Player Cards
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React.js application that showcases Royal Challengers Bengaluru (RCB) players using attractive player cards.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Displays RCB player images
+* Shows player names
+* Displays country and flag
+* Shows profession/role
+* Lists player skills
+* Responsive card layout
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* Vite
+* JavaScript (ES6)
+* CSS3
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+src/
+├── component/
+│   └── Card.jsx
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## ▶️ Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/faisalpathan1210/rcb-player-cards.git
+```
+
+2. Navigate to the project
+
+```bash
+cd rcb-player-cards
+```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Start the development server
+
+```bash
+npm run dev
+```
+
+
+## 👨‍💻 Author
+
+**Faisalkhan Pathan**
+
+GitHub: https://github.com/faisalpathan1210
+
