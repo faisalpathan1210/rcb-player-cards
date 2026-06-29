@@ -6,7 +6,7 @@ A simple React.js application that showcases Royal Challengers Bengaluru (RCB) p
 
 * Displays RCB player images
 * Shows player names
-* Displays country and flag
+* Displays country 
 * Shows profession/role
 * Lists player skills
 * Responsive card layout
